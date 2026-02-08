@@ -1,0 +1,128 @@
+(footprint "J-977"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Push button switch, mini flat pack with bent terminals")
+	(property "Reference" "REF**"
+		(at 0.471898 -9.398 45)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "98d39c35-ffb2-4abe-b18a-c4d58ccb6001")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "J-977"
+		(at 8.636 -0.508 45)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "da8c6c60-f445-4f9a-9981-fb7323890679")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/5735/50-0118-00.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ea0083db-cf44-4df7-82a1-2973d8cc7240")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Mini Flat Pack with bent terminals"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4820d9dc-bc13-4ecb-8a99-4af9296d56bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.374205 -4.245795)
+		(end 3.81 -11.43)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4580f342-4273-47a6-8419-fa8ef32b569a")
+	)
+	(fp_line
+		(start 3.81 -11.43)
+		(end 10.994205 -4.245795)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1ffea228-19fc-4619-bf9b-3725dd9b9b64")
+	)
+	(fp_line
+		(start 10.994205 -4.245795)
+		(end 3.81 2.93841)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "852c1379-7698-425f-abc3-2f838829440b")
+	)
+	(fp_circle
+		(center 4.064 -4.572)
+		(end 1.524 -2.032)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "31e2cced-47c4-4612-b714-18f797abd685")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 8.636 -8.382 315)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "a4a0c39d-0e33-48e1-973b-5ecdf5243006")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.54 -2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "758483d1-a900-4146-b22e-6fb467add397")
+	)
+	(pad "2" thru_hole circle
+		(at 2.54 2.54)
+		(size 2 2)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6d344cfb-7eb5-4fc4-a185-9310f5578673")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,139 @@
+(footprint "HA06-SM065"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Carbon composition film preset potentiometers")
+	(property "Reference" "REF**"
+		(at 0 -5.588 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "51534c9b-ce85-48b7-a30a-07958e446dc5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "HA06-SM065"
+		(at 0 -4 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "8aeceb6a-c6f6-46bb-ac65-f3fdd202bb4e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://isc.kyocera-avx.de/wp-content/uploads/Carbon_Preset_E_HA06-1.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9960cb47-fc41-433b-9b4a-abf6f3435172")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "785a1768-b67d-40b5-be73-b5d6585c4939")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -2.5 -0.5)
+		(end 2.5 0.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d9e81d18-6587-45a9-8a3e-667b58ca4892")
+	)
+	(fp_rect
+		(start -0.5 -1)
+		(end 0.5 1)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "21d9761c-448c-47b4-85ee-2fa89f46f67f")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 1.4 0)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "972e62f0-afd1-41dc-9c9a-c27392972bd4")
+	)
+	(fp_rect
+		(start -3.55 -3.55)
+		(end 3.55 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "018399c3-b28f-4fbd-a901-6b92ac039bf6")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 5.588 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "661a46af-f753-4951-b19f-00c0f031ebf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 2.5 -2.5)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "cbfb2fe3-e0b1-4d17-b86c-dbbf76d3fb35")
+	)
+	(pad "2" thru_hole circle
+		(at 0 2.5)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6f6da08e-3f94-4253-8432-26cdcda3ccf1")
+	)
+	(pad "3" thru_hole circle
+		(at -2.5 -2.5)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "7c0d5d77-cc41-4d87-8907-1122f8b8dd7a")
+	)
+	(embedded_fonts no)
+)

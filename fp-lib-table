@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ProjectFootprints")(type "KiCad")(uri "${KIPRJMOD}/ProjectFootprints.pretty")(options "")(descr ""))
+  (lib (name "prueba_cris")(type "KiCad")(uri "${KIPRJMOD}/prueba_cris.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,118 @@
+(footprint "PTN16-D"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "ROTARY POTENTIOMETER, Vertical, rear facing solder tabs")
+	(property "Reference" "REF**"
+		(at 0 -5.08 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6519607a-4159-4be8-9f15-30084c5e57b5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f8cfbd97-69ac-4e6e-8f87-f85621408ccf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.sameskydevices.com/product/resource/ptn16.pdf"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c547e119-c82e-4c36-90fc-3f8597d16370")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "ROTARY POTENTIOMETER"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "001d7998-ecf6-4991-9f6f-bb3f326f0b6a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center -7.8 0)
+		(end -6.3 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "25b9cf14-a6ca-4137-aee4-3a07aa10327f")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "f67ffc9a-e168-48f9-a757-9c1ad04b2b0d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 5.08 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "e9fe4ec0-b495-4c9c-b047-63cbcde3ff84")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.54 6.35)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "62059598-38dc-4661-a53c-977a818cc5b8")
+	)
+	(pad "2" thru_hole circle
+		(at 0 6.35)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d6f0f33f-c770-4f1f-9989-46aaa8402213")
+	)
+	(pad "3" thru_hole circle
+		(at 2.54 6.35)
+		(size 1.5 1.5)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "aa46ec7a-6a64-4486-ae1b-9df269fb91d4")
+	)
+	(embedded_fonts no)
+)
